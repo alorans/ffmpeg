@@ -8,8 +8,8 @@
 
     .dependencies = .{
         .libz = .{
-            .url = "git+https://github.com/alorans/zlib#0b735d2ac2d05f05caa1cd4d91a6c67593f8ae37",
-            .hash = "zlib-2.1.0-unreleased+1.3.2-ZZQ7laERAADF7HpgdVmi73W5KNH2StuyoJJWJee2hVir",
+            .url = "git+https://github.com/allyourcodebase/zlib#d3b5519d3b73616a6bfece0712f080029d2a9244",
+            .hash = "zlib-1.3.2-ZZQ7lc8NAAAHm9MDfplvwoesXvk4tVm6VCsiI8KnIbT0",
         },
         .mbedtls = .{
             .url = "git+https://github.com/allyourcodebase/mbedtls#3aa71a19acc173ae57b6a1114d62f2fdfd22960c",
